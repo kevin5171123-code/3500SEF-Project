@@ -1,0 +1,26 @@
+.text-button{display:block;background:none;color:var(--green);padding:16px 0 0;font-size:13px}.merchant-panel{margin:0 0 30px}.hours-form{display:flex;align-items:end;gap:16px;flex-wrap:wrap}.hours-form label{margin:0;min-width:150px}.hours-form input{margin-top:7px}.menu-editor{display:grid;grid-template-columns:1.5fr 2fr 1fr 1fr auto;align-items:end;gap:12px;padding:20px 0;border-top:1px solid var(--line)}.menu-editor label{margin:0}.menu-editor input{margin-top:6px}.menu-editor small{grid-column:1/-1}.cancel-form{display:flex;gap:12px;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}.cancel-form button{white-space:nowrap;color:#8a3829}.cancel-notice,.pickup-notice{padding:12px;border-radius:8px;background:#f7ecd6;font-size:13px}.timeline{grid-template-columns:repeat(7,minmax(0,1fr))}.step{overflow-wrap:anywhere}.meal-bottom{flex-wrap:wrap}.food-scene b{font-size:14px}details summary{cursor:pointer;padding:12px 0;font-weight:650}@media(max-width:950px){.menu-editor{grid-template-columns:1fr 1fr}.menu-editor label:nth-child(2){grid-column:1/-1}}@media(max-width:680px){.timeline{grid-template-columns:repeat(3,minmax(0,1fr))}.hours-form{display:grid;grid-template-columns:1fr 1fr}.hours-form label{min-width:0}.hours-form button{grid-column:1/-1}.cancel-form{flex-direction:column}.merchant-panel{padding:18px}.meal-body p{overflow-wrap:anywhere}.live-badge{max-width:none}}
+
+/* Deliverer mobile layout */
+@media(max-width:680px){
+ .deliverer-view header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 20px}
+ .deliverer-view .brand{grid-column:1;grid-row:1;font-size:24px}
+ .deliverer-view #logout{grid-column:2;grid-row:1/3}
+ .deliverer-view #identity{grid-column:1;grid-row:2;margin-left:0;font-size:12px}
+ .deliverer-view #identity{overflow-wrap:anywhere;min-width:0}
+ .deliverer-view .welcome{margin:14px 0 16px;padding:0}
+ .deliverer-view .welcome>div:first-child{display:none}
+ .deliverer-view .live-badge{margin-top:0;padding:8px 12px}
+ .deliverer-view .section-heading{margin-bottom:8px}
+ .deliverer-view .order-lines{margin:12px 0}
+ .deliverer-view .order p{margin:8px 0 12px}
+ .deliverer-view .timeline{margin:15px 0}
+ .deliverer-view .orders-list{padding-bottom:20px}
+ .deliverer-view .order{padding:16px;min-width:0;overflow-wrap:anywhere}
+ .deliverer-view .order-top{gap:8px}
+ .deliverer-view .order-action button{width:100%;min-height:48px}
+ .deliverer-view #refresh,.deliverer-view #logout{min-height:44px}
+ .deliverer-view .order-total small{display:block;margin-top:4px}
+ .deliverer-view .timeline{gap:12px 8px}
+ .deliverer-view #order-heading{font-size:20px;min-width:0}
+ .deliverer-view #driver-capacity{font-size:13px;line-height:1.5}
+}

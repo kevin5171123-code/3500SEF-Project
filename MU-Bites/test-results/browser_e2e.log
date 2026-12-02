@@ -1,0 +1,7 @@
+Command: python tests/browser_demo.py
+Chromium 145.0.7632.6; real Flask HTTP + temporary SQLite
+PASS: student registration through mobile UI
+PASS: restaurant registration through mobile UI
+PASS: driver registration through mobile UI
+PASS: browser registration/domain checks, login, mock verification, merchant stock editor, stock-zero Unavailable, cart, cash checkout, 7-stage delivery, pickup, polling, merchant/customer cancellation, provider registration, order isolation, persistence, logout, customer and deliverer 390px layout; no JS/console errors.
+Screenshots: test-results/browser_screenshots/
